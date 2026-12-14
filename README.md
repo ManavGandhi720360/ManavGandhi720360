@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hey, I'm Manav 👋
 
-<!--
-**ManavGandhi720360/ManavGandhi720360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Electrical and Electronic Engineering student at the 
+University of Auckland, New Zealand.
 
-Here are some ideas to get you started:
+I'm interested in embedded systems, electronics, motorsport
+engineering and the intersection between hardware and software.
+I enjoy building things from scratch and learning through
+hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+
+- PCB design and circuit development using Altium Designer
+- Embedded systems and microcontroller programming
+- Python for engineering applications and automation
+- Git and GitHub for version control and collaboration
+
+## Technical Skills
+
+| Category | Technologies |
+|----------|--------------|
+| Programming | C, Python, MATLAB |
+| Electronics | Arduino, Circuit Analysis, PCB Design |
+| Engineering Software | Altium Designer, MATLAB, Simulink |
+| Development Tools | Git, GitHub, VS Code |
+
+## Projects
+
+- BLE Temperature Monitor – Collecting and analysing indoor
+  and outdoor temperature data using MATLAB and Bluetooth Low Energy.
+- PCB Design – Developing my understanding of schematic design,
+  component placement, routing and PCB manufacturing.
+
+## Interests
+
+- Formula 1 and motorsport engineering
+- Embedded systems and electronics
+- Computer hardware
+- Automation and data acquisition
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/manav-gandhi-9040693b4/)
